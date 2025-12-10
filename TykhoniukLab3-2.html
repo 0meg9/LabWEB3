@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <title>Лабораторна 4.1 - Горизонтальні рядки</title>
+   <meta name="description" content="Завдання 4.1: П'ять горизонтальних рядків, що біжать">
+   <style>
+      body {
+         background-color: #E6E6FA; 
+         text-align: center;
+         font-family: 'Verdana', sans-serif;
+      }
+      .marquee-section {
+         margin-top: 20px;
+         margin-bottom: 20px;
+      }
+   </style>
+</head>
+<body>
+   <h1>Завдання 4.1: Горизонтальні рядки</h1>
+
+   <div class="marquee-section">
+      <marquee width="90%" height="40" bgcolor="#ADD8E6" behavior="alternate">
+         <font color="#000080" size="4">
+            <b>1. Текст коливається: </b> Цей рядок рухається з боку в бік.
+         </font>
+      </marquee>
+   </div>
+   
+   <div class="marquee-section">
+      <marquee width="90%" height="40" bgcolor="#90EE90" direction="left" behavior="scroll">
+         <font color="#006400" size="4">
+            <b>2. Текст пробігає: </b> З'являється справа і зникає зліва.
+         </font>
+      </marquee>
+   </div>
+
+   <div class="marquee-section">
+      <marquee width="90%" height="40" bgcolor="#F08080" direction="right" behavior="slide">
+         <font color="#8B0000" size="4">
+            <b>3. Текст зупиняється: </b> Рухається зліва направо і зупиниться на межі.
+         </font>
+      </marquee>
+   </div>
+
+   <div class="marquee-section">
+      <h3>Різні режими запізнення:</h3>
+      <marquee width="90%" height="40" bgcolor="#FFD700" scrollamount="10" scrolldelay="25">
+         <font color="#CC7722" size="4">
+            <b>4а. Швидкий рух: </b> Рухається швидко.
+         </font>
+      </marquee>
+      <marquee width="90%" height="40" bgcolor="#FFA07A" scrollamount="5" scrolldelay="250">
+         <font color="#8B4513" size="4">
+            <b>4б. Повільний рух (scrolldelay=250): </b> Рухається повільно, помітні паузи.
+         </font>
+      </marquee>
+   </div>
+
+</body>
+</html>+

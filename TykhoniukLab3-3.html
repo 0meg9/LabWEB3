@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <title>Лабораторна 4.2 - Вертикальні рядки</title>
+   <meta name="description" content="Завдання 4.2: П'ять вертикальних рядків (текст/рисунки)">
+   <style>
+      body 
+      {
+         background-color: #FAFAD2; 
+         text-align: center;
+         font-family: 'Times New Roman', serif;
+      }
+      .vertical-marquee 
+      {
+         display: inline-block; 
+         margin: 10px;
+         border: 1px solid #BDB76B;
+         padding: 5px;
+      }
+      .image-placeholder
+      {
+         display: block;
+         height: 30px; 
+         width: 100px; 
+         background-color: #C0C0C0; 
+         line-height: 30px; 
+         margin: 5px 0;
+         color: #333;
+         font-size: 10px;
+         text-align: center;
+      }
+   </style>
+</head>
+<body>
+   <h1>Завдання 4.2: Вертикальні рядки (текст/рисунки)</h1>  
+
+   <div class="vertical-marquee">
+      <p>1. Коливання:</p>
+      <marquee width="150" height="150" bgcolor="#B0E0E6" direction="up" behavior="alternate">
+         <font color="#4682B4" size="4">
+            Вертикальний текст<br><br>
+            <img src = "Image/Hearts.png" alt="Hearts" width="50" height="50">
+            <img src = "Image/Spades.png" alt="Spades" width="50" height="50">
+         </font>
+      </marquee>
+   </div>
+
+   <div class="vertical-marquee">
+      <p>2. Знизу до гори:</p>
+      <marquee width="150" height="150" bgcolor="#E0FFFF" direction="up" behavior="scroll" >
+         <img src="Image/Clubs.png" alt="Clubs" height="50" width="50"  >
+         <img src="Image/Hearts.png" alt="Hearts" height="50" width="50" >
+         <img src="Image/Diamonds.png" alt="Diamonds" height="50" width="50" >
+         <img src="Image/Spades.png" alt="Spades" height="50" width="50" >
+      </marquee>
+   </div>
+
+   <<div class="vertical-marquee">
+      <p>3. Згори до низу (зупинка):</p>
+      <marquee 
+         width="150" 
+         height="150" 
+         bgcolor="#F0F8FF" 
+         direction="down" 
+         behavior="slide"
+         scrollamount="2"  >
+         <br><br><br><br><br><br><br><br><br> 
+         <img src="Image/Diamonds.png" alt="Diamonds" height="50" width="50">
+         <img src="Image/Spades.png" alt="Spades" height="50" width="50">
+      </marquee>
+   </div>
+
+   <div class="vertical-marquee">
+      <p>4. Різне запізнення:</p>
+      <marquee width="150" height="70" bgcolor="#FFE4E1" direction="down" scrolldelay="60">
+         <font color="#800080" size="3">Швидкий рух</font>
+      </marquee>
+      <marquee width="150" height="70" bgcolor="#FFF0F5" direction="down" scrolldelay="200">
+         <font color="#800080" size="3">Повільний рух</font>
+      </marquee>
+   </div>
+
+</body>
+</html>
